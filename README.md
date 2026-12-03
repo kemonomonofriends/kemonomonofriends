@@ -1,6 +1,10 @@
 <div align="center">
-[sign ata](https://yyamie.atabook.org/)
-<img src="https://file.garden/aGePDE9X_j-yMokP/kemonomonofriends.png" alt="me and my gf" width="400">
+  <a href="https://yyamie.atabook.org/">sign ata</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/desiredriven/">narwie♡</a>
+</div>
+<div align="center">
+<img src="https://file.garden/aGePDE9X_j-yMokP/kemonomonofriends.png" alt="me and my gf" width="350">
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31rj3bbtw5nlxqoubgxjahgkzvhi&redirect=true">
