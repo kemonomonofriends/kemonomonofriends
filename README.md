@@ -4,7 +4,7 @@
   <a href="https://github.com/desiredriven/">narwie♡</a>
 </div>
 <div align="center">
-<img src="https://file.garden/aGePDE9X_j-yMokP/kemonomonofriends.png" alt="me and my gf" width="350">
+<img src="https://file.garden/aGePDE9X_j-yMokP/kemonomonofriends.png" alt="me and my gf" width="250">
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31rj3bbtw5nlxqoubgxjahgkzvhi&redirect=true">
