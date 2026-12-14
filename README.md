@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://yyamie.atabook.org/"><sub>atab</sub>ook</a>
+  <a href="https://yyamie.atabook.org/"><sup>新</sup>book</a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/desiredriven/">@<sub>na</sub>rwie ♡</a>
 </div>
