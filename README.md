@@ -3,7 +3,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/desiredriven/">@<sub>kou</sub>tei ♡</a>
 
-place holder for now $\textsf{\color{#eb8ab7}٩(^ᗜ^ )و ´-}$
+place holder for now $\textsf{\color{#eb8ab7}(..◜ᴗ◝..)}$
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31rj3bbtw5nlxqoubgxjahgkzvhi&redirect=true">
