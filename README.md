@@ -3,6 +3,8 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/desiredriven/">@<sub>kou</sub>tei ♡</a>
 
+<hr style="border: none; height: 2; background-color: #333; width: 50;">
+
 place holder for now $\textsf{\color{#eb8ab7}(..◜ᴗ◝..)}$
 
 <p align="center">
