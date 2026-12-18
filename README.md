@@ -7,6 +7,8 @@
 
 place holder for now $\textsf{\color{#eb8ab7}(..◜ᴗ◝..)}$
 
+<img src="https://file.garden/aGePDE9X_j-yMokP/Screenshot%202026-12-18%20184325.png" alt="poop" width="250">
+
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31rj3bbtw5nlxqoubgxjahgkzvhi&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rj3bbtw5nlxqoubgxjahgkzvhi&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=true&bar_color=53b14f&bar_color_cover=true">
