@@ -5,8 +5,6 @@
 
 <hr style="border: none; height: 2; background-color: #333; width: 50;">
 
-place holder for now $\textsf{\color{#eb8ab7}(..◜ᴗ◝..)}$
-
 <img src="https://file.garden/aGePDE9X_j-yMokP/Screenshot%202026-12-18%20184325.png" alt="poop" width="250">
 
 <p align="center">
